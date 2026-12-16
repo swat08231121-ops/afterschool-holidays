@@ -9,7 +9,7 @@
       "lastChecked": "2026-12-16",
       "failureStreak": 102,
       "lastFailureDate": "2026-12-16",
-      "lastError": "UND_ERR_CONNECT_TIMEOUT"
+      "lastError": "공휴일 규정 본문 확인 실패"
     },
     "kasiCalendar": {
       "url": "https://astro.kasi.re.kr/life/post/calendarData",
@@ -138,7 +138,7 @@
     "autoApplied": [],
     "reviewRequired": true,
     "categories": [
-      "공식자료 연결 지속 실패",
+      "공식자료 확인 지속 실패",
       "공식자료 파싱 지속 실패"
     ],
     "successfulYears": 1,
