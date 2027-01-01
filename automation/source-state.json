@@ -6,15 +6,15 @@
       "url": "https://www.law.go.kr/LSW/lsInfoP.do?ancYnChk=0&lsId=002404",
       "hash": "",
       "available": false,
-      "lastChecked": "2026-12-31",
-      "failureStreak": 117,
-      "lastFailureDate": "2026-12-31",
+      "lastChecked": "2027-01-01",
+      "failureStreak": 118,
+      "lastFailureDate": "2027-01-01",
       "lastError": "UND_ERR_CONNECT_TIMEOUT"
     },
     "kasiCalendar": {
       "url": "https://astro.kasi.re.kr/life/post/calendarData",
       "available": true,
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "failureStreak": 0,
       "lastFailureDate": "",
       "lastError": ""
@@ -90,13 +90,13 @@
         "2027-07-17": "제헌절",
         "2027-07-19": "대체공휴일(제헌절)"
       },
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "available": true,
       "lastError": "2027년 달력자료 구간을 찾지 못했습니다.",
       "almanacFailureStreak": 0,
       "almanacLastFailureDate": "",
-      "parseFailureStreak": 77,
-      "parseLastFailureDate": "2026-12-31"
+      "parseFailureStreak": 78,
+      "parseLastFailureDate": "2027-01-01"
     },
     "2028": {
       "official": false,
@@ -124,17 +124,29 @@
         "2028-06-06": "현충일",
         "2028-07-17": "제헌절"
       },
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "available": true,
       "lastError": "",
       "parseFailureStreak": 0,
       "parseLastFailureDate": "",
       "almanacFailureStreak": 0,
       "almanacLastFailureDate": ""
+    },
+    "2029": {
+      "official": false,
+      "almanacHash": "",
+      "parseOk": false,
+      "lastChecked": "2027-01-01",
+      "available": true,
+      "lastError": "2029년 달력자료 구간을 찾지 못했습니다.",
+      "parseFailureStreak": 1,
+      "parseLastFailureDate": "2027-01-01",
+      "almanacFailureStreak": 0,
+      "almanacLastFailureDate": ""
     }
   },
   "lastResult": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "autoApplied": [],
     "reviewRequired": true,
     "categories": [
